@@ -1,4 +1,4 @@
-# Hi, I'm Faisal 👋
+# Hi, I'm Faisal 
 
 I'm a full stack developer in Dhaka, Bangladesh. Most of my work is Laravel on the back end and Next.js or React on the front end, with TypeScript wherever I can get it.
 
