@@ -4,7 +4,6 @@
 
 ### Full-Stack Web Developer · Laravel · React · Next.js
 
-*ওয়েব অ্যাপ্লিকেশন বানাই, যেগুলো সত্যিকারের ব্যবসার কাজে লাগে।*
 *I build web applications that run real businesses.*
 
 <br/>
@@ -25,7 +24,7 @@
 I am a full-stack developer from Bangladesh. I design and build the whole product: the database, the API, the admin panel and the customer-facing site. My work is mostly in **business software**, such as school ERPs, e-commerce stores and back-office dashboards, where correctness, clear data models and a good day-to-day experience for staff matter more than flashy features.
 
 - 🧱 I like **modular, well-documented systems** that another developer can pick up without a call.
-- 🌐 I build **bilingual (বাংলা + English)** interfaces, with Bangla typography and local conventions such as Taka formatting handled properly.
+- 🌐 I build **bilingual (Bangla + English)** interfaces, with Bangla typography and local conventions such as Taka formatting handled properly.
 - ✅ I write tests and verify features against a real running server, not only on paper.
 
 ---
