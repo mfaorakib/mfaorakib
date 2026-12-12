@@ -83,6 +83,10 @@ I'm comfortable at every stage of a project: gathering requirements, designing t
 
 Bengali (native), English (working proficiency)
 
+## Availability
+
+Open to freelance projects and collaborations alongside my full-time role.
+
 ## References
 
 Available on request.

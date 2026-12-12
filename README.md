@@ -44,6 +44,8 @@ I've been building web software for over four years: e-commerce platforms, resta
 
 ## Say hello
 
+I'm open to freelance projects and collaborations: business and management systems, e-commerce builds, admin dashboards and API development. If you have something in mind, send me a message.
+
 - Email: [mfaorakib@gmail.com](mailto:mfaorakib@gmail.com)
 - LinkedIn: [linkedin.com/in/mfaorakib](https://linkedin.com/in/mfaorakib)
 - Portfolio: [mfaorakibportfolio.web.app](https://mfaorakibportfolio.web.app)
