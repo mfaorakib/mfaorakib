@@ -16,7 +16,6 @@ I've been building web software for over four years: e-commerce platforms, resta
 
 **Public, on this account**
 
-- [EasySchool ERP](https://github.com/mfaorakib/easy_school_erp): a school management system in Laravel 12, split into 37 modules (admission, fees, exams, attendance, HR and payroll, library, transport and more). Comes with Docker setup and docs.
 - [E-commerce app](https://github.com/mfaorakib/ecommercepro): products, cart, orders, comments and an admin area, in Laravel.
 - [Commerce back-office](https://github.com/mfaorakib/boilar_admin): a Vue/Nuxt admin panel on top of a [Laravel API](https://github.com/mfaorakib/boilar_api) that handles products, orders, payments, shipping, reports and roles.
 
@@ -26,6 +25,10 @@ I've been building web software for over four years: e-commerce platforms, resta
 - [Briddhi Technology](https://briddhi.net): React front end on a Laravel API with a custom CMS panel. I designed the database schema too.
 - [BatteryLow Global](https://batterylowglobal.com): Nuxt.js front end with Strapi.
 - [FeedBoss AI](https://feedboss.ai) and [BatteryLow Games](https://batterylowgames.com): custom WordPress builds, no ready-made theme.
+
+**Private projects**
+
+- EasySchool ERP: a school management system in Laravel 12, split into 37 modules (admission, fees, exams, attendance, HR and payroll, library, transport and more). The code is in a private repository; happy to walk through it on a call.
 
 ## Tools I reach for
 

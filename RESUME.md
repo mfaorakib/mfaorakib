@@ -52,7 +52,7 @@ I'm comfortable at every stage of a project: gathering requirements, designing t
 - **[BatteryLow Global](https://batterylowglobal.com)** (Nuxt.js, Strapi): responsive Nuxt.js front end, Strapi APIs and deployment support.
 - **[FeedBoss AI](https://feedboss.ai)** (WordPress): fully custom UI/UX and functionality, built without a pre-made theme.
 - **[BatteryLow Games](https://batterylowgames.com)** (WordPress): custom WordPress theme for a gaming company's website.
-- **[EasySchool ERP](https://github.com/mfaorakib/easy_school_erp)** (Laravel 12, MySQL, Docker): a 37-module school management system. Open source, on this account.
+- **EasySchool ERP** (Laravel 12, MySQL, Docker): a 37-module school management system. Private repository; code walkthrough on request.
 
 ## Skills
 
